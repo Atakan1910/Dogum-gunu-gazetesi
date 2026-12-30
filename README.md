@@ -1,5 +1,7 @@
 # 📰 Doğum Gününün Gazetesi — Vintage Gazete Stüdyosu
 
+**Canlı Demo:** [https://atakan1910.github.io/Dogum-gunu-gazetesi/](https://atakan1910.github.io/Dogum-gunu-gazetesi/)
+
 Seçtiğiniz herhangi bir tarihte dünyada yaşanan olayları **Wikimedia On This Day REST API** üzerinden çekerek kişiselleştirilebilir, indirilebilir ve yazdırılabilir bir vintage gazete ön sayfasına dönüştüren React web uygulaması.
 
 ## ✨ Öne Çıkan Özellikler
